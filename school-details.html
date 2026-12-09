@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Greenfield Public School – School Details</title>
+<style>
+  :root {
+    --bg: #f5f7f2;
+    --surface: #ffffff;
+    --ink: #1c2a24;
+    --muted: #5a6b62;
+    --line: #d9e0d6;
+    --brand: #1f5f4a;
+    --brand-ink: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121a16;
+      --surface: #1a2520;
+      --ink: #e8efe9;
+      --muted: #9db0a5;
+      --line: #2b3a33;
+      --brand: #4fae8c;
+      --brand-ink: #0e1713;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+  }
+  header {
+    background: var(--brand);
+    color: var(--brand-ink);
+    padding: 2.5rem 1.25rem;
+    text-align: center;
+  }
+  header h1 { margin: 0 0 .25rem; font-size: clamp(1.6rem, 4vw, 2.4rem); }
+  header p { margin: 0; opacity: .9; font-style: italic; }
+  main { max-width: 900px; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; }
+  section {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 1.25rem;
+  }
+  h2 { margin: 0 0 .75rem; font-size: 1.25rem; color: var(--brand); }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: .5rem .25rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { width: 38%; font-weight: 600; color: var(--muted); }
+  tr:last-child th, tr:last-child td { border-bottom: 0; }
+  .table-wrap { overflow-x: auto; }
+  ul { margin: 0; padding-left: 1.25rem; }
+  a { color: var(--brand); }
+  a:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+  footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 1rem; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Greenfield Publiic School</h1>
+  <p>Learning today, leading tomorrow</p>
+</header>
+
+<main>
+  <section>
+    <h2>About the school</h2>
+    <p>Greenfield Public School is a co-educational day school offering quality education from Kindergarten to Grade 12, with a focus on academics, sports and character building.</p>
+  </section>
+
+  <section>
+    <h2>General information</h2>
+    <div class="table-wrap">
+      <table>
+        <tr><th>School name</th><td>Greenfield Public School</td></tr>
+        <tr><th>Established</th><td>1995</td></tr>
+        <tr><th>Board / Affiliation</th><td>CBSE (Affiliation No. 1234567)</td></tr>
+        <tr><th>Classes</th><td>KG to Grade 12</td></tr>
+        <tr><th>Medium of instruction</th><td>English</td></tr>
+        <tr><th>Principal</th><td>Dr. A. Kumar</td></tr>
+        <tr><th>School timings</th><td>8:30 AM – 3:30 PM (Mon–Fri)</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Address</th><td>12, Main Road, Anna Nagar, Chennai – 600040</td></tr>
+        <tr><th>Phone</th><td><a href="tel:+914412345678">+91 44 1234 5678</a></td></tr>
+        <tr><th>Email</th><td><a href="mailto:info@greenfieldschool.example">info@greenfieldschool.example</a></td></tr>
+        <tr><th>Website</th><td><a href="https://www.greenfieldschool.example">www.greenfieldschool.example</a></td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Facilities</h2>
+    <ul>
+      <li>Science, computer and language laboratories</li>
+      <li>Library with over 10,000 books</li>
+      <li>Playground, basketball court and indoor games hall</li>
+      <li>Smart classrooms</li>
+      <li>Transport service covering major city routes</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Fee structure (per year)</h2>
+    <div class="table-wrap">
+      <table>
+        <tr><th>KG – Grade 5</th><td>₹ 45,000</td></tr>
+        <tr><th>Grade 6 – Grade 8</th><td>₹ 55,000</td></tr>
+        <tr><th>Grade 9 – Grade 12</th><td>₹ 65,000</td></tr>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>&copy; 2026 Greenfield Public School. All rights reserved.</footer>
+
+</body>
+</html>
