@@ -14,6 +14,6 @@ class new:
 		print(self.Math)
 		print(self.Bio)
 		print(self.Phy)
-x=new("Pranav Patel",123333,175555,199,199,180,)
+x=new("Pranav Patel",123333,175555,10599,1959,182220,)
 x.Marks()
 
